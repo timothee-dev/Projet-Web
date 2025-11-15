@@ -1,0 +1,29 @@
+nav {
+  background-color: #333;
+  padding: 10px;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-around;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 16px;
+}
+
+.Présentation {
+  background-color: #f4f4f4;
+  text-align: center;
+  padding: 50px;
+}
+
+img {
+  height: 200px;
+  width: 350px;
+}
